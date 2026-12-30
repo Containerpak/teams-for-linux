@@ -4,7 +4,7 @@
   "name": "Portal for Teams",
   "description": "Use Microsoft Teams from a Linux desktop client.",
   "version": "2.20.1",
-  "image": "ghcr.io/containerpak/teams-for-linux@sha256:99c42488d448b854fab215d26e80fb453c6b1e8a41f767e12c274288049eb4ac",
+  "image": "ghcr.io/containerpak/teams-for-linux@sha256:11c008aa4038b3e8b407e58475f7245c867729bd1d91a645f8a4bf842e1d459a",
   "binaries": [
     "/usr/bin/teams-for-linux"
   ],
